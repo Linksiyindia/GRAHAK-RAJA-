@@ -314,7 +314,7 @@ def main():
                 primary_cat = labels[2] if len(labels) > 2 else "भारत"
                 thumb_https_url = create_and_upload_thumbnail(title, primary_cat)
 
-                meta_desc = f"भावी भारत न्यूज़: {title} - {body_paras[0][:100]}"
+                meta_desc = f"GRAHAK RAJA : {title} - {body_paras[0][:100]}"
                 tags_line = ", ".join(labels)
                 lt, gt = chr(60), chr(62)
 
