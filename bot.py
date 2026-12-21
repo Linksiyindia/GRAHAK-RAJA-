@@ -203,7 +203,7 @@ def create_and_upload_thumbnail(title, category_tag):
         start_y += line_height
 
     draw.rectangle([20, height - 86, width - 20, height - 20], fill=(15, 15, 20))
-    draw.text((85, height - 68), "www.bhavibharat.net", fill=(255, 215, 0), font=en_footer)
+    draw.text((85, height - 68), "www.Grahakraja.co.in", fill=(255, 215, 0), font=en_footer)
     draw.text((385, height - 70), "|  केवल प्रमाणित और सटीक खबरें", fill=(235, 235, 235), font=hi_footer)
 
     buf = io.BytesIO()
@@ -322,7 +322,7 @@ def main():
                     f'{lt}div style="text-align:center; margin-bottom:20px;"{gt}{lt}img src="{thumb_https_url}" alt="{title}" style="max-width:100%; height:auto; border-radius:8px;" /{gt}{lt}/div{gt}'
                 ]
                 for idx, para in enumerate(body_paras):
-                    prefix = f'{lt}strong style="color:#8C010E;"{gt}भावी भारत न्यूज़:{lt}/strong{gt} ' if idx == 0 else ''
+                    prefix = f'{lt}strong style="color:#8C010E;"{gt}Grahakraja:{lt}/strong{gt} ' if idx == 0 else ''
                     html_parts.append(f'{lt}p style="font-size:17px; line-height:1.8; color:#222; margin-bottom:18px;"{gt}{prefix}{para}{lt}/p{gt}')
 
                 html_parts.append(
